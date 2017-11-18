@@ -13,7 +13,7 @@ The wiki is currently just very sketchy.
     * `./manage.py collectstatic`
    This has to be done in the development containers, which will save the files in the host machine, so they can be used later also in the production containers.
  * Create users
-    * TODO: Maybe this can be done with some initial fixtures for auth.
+    * `./manage.py createsuperuser`
 
 
 
