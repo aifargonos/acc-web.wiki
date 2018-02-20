@@ -26,6 +26,7 @@ The wiki is currently just very sketchy.
  * Create database by right click on the project -> Django -> Migrate...
  * Run `manage.py createsuperuser` in directory `acc-web/web` to create superuser.
  * Run the development server by right click on the project -> Run As -> PyDev: Django.
+ * Add environment variable DEBUG=true to created run configurations.
 
 __TODO:__ Have a look at [Virtualenv](https://virtualenv.pypa.io/en/stable/), maybe it's better for development environment.
 
